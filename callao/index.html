@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>MUSA · Callao, contado al oído</title>
+<meta name="description" content="Tres historias de la Gran Vía en el Callao, con audio: la plaza, el Edificio Carrión y el Palacio de la Música. Sin instalar nada.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Callao, contado al oído · MUSA">
+<meta property="og:description" content="Tres historias de la Gran Vía, con audio. Sin instalar nada.">
+<meta property="og:image" content="https://www.musaparadis.com/callao/img/plaza.jpg">
+<meta name="theme-color" content="#f4eee2">
+<link rel="icon" type="image/png" href="/assets/landing/favicon.eac1ace1.png">
+<link rel="preload" as="font" type="font/woff2" href="/assets/landing/fraunces-900.449683a2.woff2" crossorigin>
+<style>
+@font-face{font-family:Fraunces;font-weight:600;font-display:swap;src:url(/assets/landing/fraunces-600.6c521583.woff2) format("woff2")}
+@font-face{font-family:Fraunces;font-weight:900;font-display:swap;src:url(/assets/landing/fraunces-900.449683a2.woff2) format("woff2")}
+@font-face{font-family:Fraunces;font-style:italic;font-weight:400;font-display:swap;src:url(/assets/landing/fraunces-italic-400.febcd0f3.woff2) format("woff2")}
+:root{--papel:#f4eee2;--tarjeta:#fffdf8;--tinta:#1a1208;--suave:#6b5d4d;--vino:#7a1f2b;--linea:#d9cdb8}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+html,body{margin:0;background:var(--papel);color:var(--tinta)}
+body{font:17px/1.55 Fraunces,Georgia,serif}
+a{color:var(--vino)}
+main{max-width:620px;margin:0 auto;padding:0 16px 40px}
+.cab{display:flex;align-items:center;gap:10px;padding:16px 0 4px}
+.cab img{width:36px;height:36px;border-radius:50%}
+.cab b{font-weight:900;letter-spacing:.14em;font-size:17px}
+.intro{padding:14px 0 6px;text-align:center}
+.kicker{font:600 12.5px/1 system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--vino);margin:0 0 10px}
+h1{font-weight:900;font-size:35px;line-height:1.06;margin:0 0 12px;text-wrap:balance}
+.lema{font-style:italic;font-size:19px;color:var(--suave);margin:0 auto;max-width:30ch;text-wrap:balance}
+.historia{background:var(--tarjeta);border:1px solid var(--linea);border-radius:18px;overflow:hidden;margin:22px 0;box-shadow:0 8px 24px rgba(90,60,30,.08)}
+.historia figure{margin:0}
+.historia img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:#e8dfcd}
+#carrion img{object-position:50% 12%}
+figcaption{font:11.5px/1.35 system-ui,sans-serif;color:var(--suave);padding:6px 14px 0}
+figcaption a{color:inherit}
+.cuerpo{padding:10px 18px 20px}
+.num{font:600 12.5px/1.3 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--suave);margin:8px 0 6px}
+.num span{display:inline-block;min-width:22px;height:22px;line-height:22px;border-radius:11px;background:var(--vino);color:#fff;text-align:center;margin-right:4px;letter-spacing:0}
+h2{font-weight:900;font-size:27px;line-height:1.1;margin:0 0 6px}
+.resumen{margin:0 0 14px;color:var(--suave);font-size:16.5px}
+.reproductor{background:var(--papel);border:1px solid var(--linea);border-radius:14px;padding:10px 10px 8px}
+audio{display:block;width:100%;height:46px}
+.voz{font:13px/1.3 system-ui,sans-serif;color:var(--suave);margin:6px 4px 0}
+.voz b{color:var(--tinta);font-weight:600}
+details{margin-top:12px}
+summary{cursor:pointer;font:600 15px/1.3 system-ui,sans-serif;color:var(--vino);padding:10px 0;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+ ";font-weight:700}
+details[open] summary::before{content:"− "}
+.texto p{margin:0 0 10px;font-size:16.5px}
+.siguiente{text-align:center;margin:30px 0 0;padding:26px 18px 24px;border:1.5px solid var(--vino);border-radius:18px;background:var(--tarjeta)}
+.siguiente h2{font-size:25px}
+.siguiente p{margin:0 0 18px;color:var(--suave)}
+.tienda{display:block;margin:0 auto 12px;width:max-content;max-width:100%}
+.tienda img{height:54px;width:auto;display:block}
+.android{display:block;margin:0 auto;max-width:300px;padding:13px 18px;border:1.5px solid var(--tinta);border-radius:12px;color:var(--tinta);text-decoration:none;font:700 16px/1.25 system-ui,sans-serif}
+.android small{display:block;font:500 13px/1.3 system-ui,sans-serif;color:var(--suave);margin-top:2px}
+.dev-android .tienda{order:2}
+.cta{display:flex;flex-direction:column}
+.dev-android .android{order:1;background:var(--vino);border-color:var(--vino);color:#fff;margin-bottom:12px}
+.dev-android .android small{color:#f1dfe2}
+.pie{margin:26px 0 0;text-align:center;font:13px/1.5 system-ui,sans-serif;color:var(--suave)}
+.pie a{color:inherit}
+@media (min-width:640px){h1{font-size:44px}body{font-size:18px}.historia{margin:28px 0}.historia img{aspect-ratio:16/9}}
+@media (prefers-reduced-motion:no-preference){summary{transition:color .15s}}
+</style>
+</head>
+<body>
+<main>
+  <header class="cab"><img src="/assets/landing/logo.9a2c2410.webp" alt="" width="36" height="36"><b>MUSA</b></header>
+
+  <section class="intro">
+    <p class="kicker">Gran Vía · Callao</p>
+    <h1>Callao, contado al oído</h1>
+    <p class="lema">Tres historias de lo que tienes delante. Ponte los auriculares, mira a tu alrededor y dale al ▶.</p>
+  </section>
+
+  <article class="historia" id="plaza">
+    <figure>
+      <img src="img/plaza.jpg" alt="La Plaza del Callao y sus cines en la Gran Vía." width="960" height="640" fetchpriority="high">
+      <figcaption>Foto: Diriye Amey from Locarno, Switzerland · <a href="https://commons.wikimedia.org/wiki/File:City_of_Madrid_(18038988892).jpg" rel="noopener">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a></figcaption>
+    </figure>
+    <div class="cuerpo">
+      <p class="num"><span>1</span> de 3 · Plaza del Callao, Madrid</p>
+      <h2>Plaza del Callao</h2>
+      <p class="resumen">La plaza de los grandes estrenos: la Gran Vía como Broadway madrileño.</p>
+      <div class="reproductor">
+        <audio controls preload="none" src="https://ruta.musaparadis.com/audio/plaza-callao.mp3" aria-label="Escuchar: Plaza del Callao"></audio>
+        <p class="voz"><b>0:55</b> · Voz IA de Gabriel Blanco</p>
+      </div>
+      <details>
+        <summary>Leer la historia</summary>
+        <div class="texto"><p>Estás en el kilómetro cero del cine en Madrid. Durante casi un siglo, la Plaza del Callao y sus grandes salas han sido el escaparate del estreno: alfombras rojas, focos, colas que daban la vuelta a la manzana y luminosos gigantes trepando por las fachadas. Levanta la vista y busca el Edificio Carrión, el rascacielos racionalista de los años treinta rematado por el mítico rótulo, tantas veces fotografiado como símbolo de la ciudad. Aquí la Gran Vía se convierte del todo en el Broadway madrileño, la avenida de las luces, los teatros y las salas oscuras. Hoy compite con las multisalas de las afueras, pero las noches de gran estreno la plaza aún se llena de fans y de cámaras. Ponte en el centro, entre el gentío, y gira sobre ti mismo: neones por todas partes. Estás dentro de la pantalla más grande de Madrid, la de la calle.</p></div>
+      </details>
+    </div>
+  </article>
+  <article class="historia" id="carrion">
+    <figure>
+      <img src="img/carrion.jpg" alt="El Edificio Carrión, con el neón de Schweppes en lo alto y el rótulo del Capitol." width="960" height="715" loading="lazy">
+      <figcaption>Foto: kallerna · <a href="https://commons.wikimedia.org/wiki/File:Edificio_Carri%C3%B3n_2024.jpg" rel="noopener">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a></figcaption>
+    </figure>
+    <div class="cuerpo">
+      <p class="num"><span>2</span> de 3 · Gran Vía, 41</p>
+      <h2>Edificio Carrión</h2>
+      <p class="resumen">El rascacielos art déco de la Gran Vía coronado por el neón de Schweppes.</p>
+      <div class="reproductor">
+        <audio controls preload="none" src="https://ruta.musaparadis.com/audio/capitol.mp3" aria-label="Escuchar: Edificio Carrión"></audio>
+        <p class="voz"><b>0:43</b> · Voz IA de Gabriel Blanco</p>
+      </div>
+      <details>
+        <summary>Leer la historia</summary>
+        <div class="texto"><p>Levanta la vista al final de la Gran Vía. Ese edificio con forma de proa de barco, todo curvas y líneas horizontales, es el Edificio Carrión, de 1933: puro art déco, el momento en que Madrid quiso parecerse a Nueva York. Corónalo el neón de Schweppes, encendido desde los años cincuenta, uno de los rótulos más famosos de Europa. Y hay una película que lo grabó para siempre: El día de la bestia, de Álex de la Iglesia. ¿Recuerdas a los protagonistas colgando del rótulo luminoso, sobre el vacío de la Gran Vía, buscando al Anticristo? Era aquí. Espera a que caiga la tarde y mira cómo se enciende. Es Madrid en un plano.</p></div>
+      </details>
+    </div>
+  </article>
+  <article class="historia" id="palacio">
+    <figure>
+      <img src="img/palacio.jpg" alt="Fachada del Palacio de la Música en la Gran Vía" width="960" height="732" loading="lazy">
+      <figcaption>Foto: Luis García (Zaqarbal) · <a href="https://commons.wikimedia.org/wiki/File:Palacio_de_la_M%C3%BAsica_(Madrid)_02.jpg" rel="noopener">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a></figcaption>
+    </figure>
+    <div class="cuerpo">
+      <p class="num"><span>3</span> de 3 · Gran Vía, 35</p>
+      <h2>Palacio de la Música</h2>
+      <p class="resumen">Nació en 1926 como sala de conciertos, fue cine durante ochenta años y lleva cerrado desde 2008 esperando otra función.</p>
+      <div class="reproductor">
+        <audio controls preload="none" src="https://ruta.musaparadis.com/audio/palacio-musica.mp3" aria-label="Escuchar: Palacio de la Música"></audio>
+        <p class="voz"><b>0:50</b> · Voz IA de Gabriel Blanco</p>
+      </div>
+      <details>
+        <summary>Leer la historia</summary>
+        <div class="texto"><p>Mira la fachada de ladrillo y piedra, con sus ventanas ovaladas: detrás hay una sala que ha cambiado de oficio más que ningún vecino de la Gran Vía. Secundino Zuazo la diseñó en 1926 para conciertos, con un órgano dentro y un interior inspirado nada menos que en el Hospital de la Caridad de Sevilla. Duró poco como sala de música: enseguida se hizo cine, y cine siguió ochenta años. Aquí se hizo cola para ver «Lo que el viento se llevó». El órgano ardió en 1932 y nunca volvió. En 2008 se apagó la última proyección y el edificio se quedó mudo en la avenida más ruidosa de Madrid. El plan es que vuelva a sonar música dentro, como se pensó al principio. Si un día lo ves abierto, habrá cerrado el círculo.</p></div>
+      </details>
+    </div>
+  </article>
+
+  <section class="siguiente" id="app">
+    <h2>Sigue en la app</h2>
+    <p>MUSA cuenta así más lugares de Madrid y de otras ciudades, a tu paso.</p>
+    <div class="cta" id="cta">
+      <a class="tienda" id="ios" href="https://ruta.musaparadis.com/go/flyer-callao-web"><img src="/assets/landing/badge-appstore-es.b3bca9d8.svg" alt="Descárgala en la App Store" width="162" height="54"></a>
+      <a class="android" id="and" href="https://ruta.musaparadis.com/android">Android: pruébala antes que nadie<small>Te lleva un minuto</small></a>
+    </div>
+  </section>
+
+  <p class="pie">Voces generadas con IA. Historias y audio de MUSA. · <a href="/">musaparadis.com</a></p>
+</main>
+<script>
+(function () {
+  var ua = navigator.userAgent || '';
+  var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var android = /Android/i.test(ua);
+  var cta = document.getElementById('cta');
+  if (android) cta.className = 'cta dev-android';
+  // En ordenador, el botón de iPhone va directo a la ficha de la tienda.
+  if (!ios && !android) document.getElementById('ios').href = 'https://apps.apple.com/app/id6795834796';
+  // Una sola voz a la vez.
+  var audios = document.querySelectorAll('audio');
+  audios.forEach(function (a) {
+    a.addEventListener('play', function () {
+      audios.forEach(function (o) { if (o !== a) o.pause(); });
+    });
+  });
+})();
+</script>
+</body>
+</html>
